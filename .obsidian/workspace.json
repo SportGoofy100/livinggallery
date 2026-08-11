@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "03-Budget/Gesamtbudget.md",
+                "file": "01-Konzept/Raumkonzept.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Gesamtbudget"
+              "title": "Raumkonzept"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "03-Budget/Gesamtbudget.md",
+                "file": "01-Konzept/Raumkonzept.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "03-Budget/Gesamtbudget.md",
+                "file": "01-Konzept/Raumkonzept.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "03-Budget/Gesamtbudget.md",
+                "file": "01-Konzept/Raumkonzept.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -188,9 +188,31 @@
       "bases:Neue Base erstellen": false
     }
   },
-  "active": "b1e358fe5ffecc57",
+  "active": "4058addcea917df8",
   "lastOpenFiles": [
-    "01-Konzept/Raumkonzept.md",
-    "01-Konzept/Farbpalette.md"
+    "assets/PXL_20260802_183930371.jpg",
+    "assets/PXL_20260802_183926808.MP.jpg",
+    "assets/PXL_20260802_183922694.MP.jpg",
+    "assets/PXL_20260802_183908160.jpg",
+    "assets/PXL_20260802_183859611.jpg",
+    "assets/PXL_20260802_183855352.MP.jpg",
+    "assets/PXL_20260802_183838381.MP.jpg",
+    "assets/PXL_20260802_183830931.jpg",
+    "assets/PXL_20260802_183822216.MP.jpg",
+    "assets/PXL_20260802_183813660.jpg",
+    "assets/PXL_20260802_183808762.MP.jpg",
+    "assets/Photos-1-001",
+    "assets/Photos-1-001.zip",
+    "assets",
+    "Neuer Ordner",
+    "01-Konzept/Farbpalette.md",
+    "02-Räume/01-Wohn-Schlafraum/Analyse.md",
+    "02-Räume/01-Wohn-Schlafraum/Einkaufsliste.md",
+    "02-Räume/01-Wohn-Schlafraum/Entscheidungen.md",
+    "02-Räume/01-Wohn-Schlafraum/Grundriss.md",
+    "03-Budget/Gesamtbudget.md",
+    "README.md",
+    "04-Dokumentation/Fortschritt.md",
+    "01-Konzept/Raumkonzept.md"
   ]
 }
