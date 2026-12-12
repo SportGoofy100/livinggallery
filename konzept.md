@@ -1,6 +1,6 @@
 # LIVING GALLERY MORSBACH
 
-### Konzept für eine preisgekrönte One-Pager-Website · Ferienwohnung trifft Galerie
+### Konzept für einen One-Pager · Ferienwohnung trifft Galerie
 
 ---
 
@@ -10,7 +10,7 @@
 
 Die Website inszeniert die Ferienwohnung *Living Gallery Morsbach* nicht als gewöhnliche Fewo, sondern als **lebendige Galerie mit Schlafmöglichkeit**: Jede Sektion der Seite verbindet Aufenthaltserlebnis (Sauna, Terrasse, Fernsicht, Basilika St. Gertrud, Naturpark Bergisches Land) mit der Kunst von **micinterart (Micaella Cervinscaia)**, deren Mixed-Media-Werke aus Holz, Acryl, Blattgold und 3D-Elementen die Wände der Wohnung füllen.
 
-Der Clou, der die Seite von jeder anderen Fewo-Website abhebt: **Die Kunst im Raum ist käuflich.** Jedes Werk trägt einen QR-Code, der zu einer eigenen Werksseite führt – mit Geschichte, Material, Format und Direktkauf. Die Website verkauft damit zwei Produkte gleichzeitig: **Nächte** und **Originalkunst**.
+**Die Kunst im Raum ist käuflich.** Wer vor einem Original steht, findet über ein kleines QR-Schild dessen Geschichte, Material, Format und Preis. Zum Start kann man das Werk bei Micaella anfragen, ohne ein Konto anzulegen. Wer einen Aufenthalt plant, kommt von der Startseite direkt zur Verfügbarkeit der Wohnung.
 
 **Claim-Ideen:**
 
@@ -25,10 +25,10 @@ Der Clou, der die Seite von jeder anderen Fewo-Website abhebt: **Die Kunst im Ra
 
 | Ziel                                               | Umsetzung auf der Seite                                             |
 | -------------------------------------------------- | ------------------------------------------------------------------- |
-| Direktbuchungen maximieren                         | Sticky „Buchen"-CTA, Preisanzeige, Verfügbarkeit im Hero            |
+| Aufenthalte vermitteln                             | „Verfügbarkeit prüfen“ führt direkt in den bestehenden Buchungskalender |
 | Kunst verkaufen                                    | QR-Journey, Werkschau, „Werk entdecken"-Triggers                    |
 | Markenaufbau „Living Gallery" als eigene Kategorie | Einzigartige Inszenierung, Shareability („sieh dir diese Seite an") |
-| Besucher-Konversion: Online → realer Besuch        | „Wer hängt gerade an der Wand?"-Ticker = Wiederkehr-Anreiz          |
+| Wiederkehr ermöglichen                             | Die Galerie zeigt anhand der gepflegten Hängung, was gerade im Raum ist |
 | Cross-Promotion micinterart                        | Workshops &amp; Künstlerin als Sektion, Link zur Hauptseite         |
 
 
@@ -55,7 +55,7 @@ Zwei Welten, die den Wechsel zwischen Abend (Wohnen) und Tag (Landschaft) abbild
 
 - **Display:** eine expressive Serifenschrift mit Charakter (z. B. „Editorial New"-Klasse oder Variable Font mit optischer Größe) für Headlines – Museumstafel trifft Editorial.
 - **Text/UI:** schlichte Grotesk (z. B. „Suisse"- / „Neue Haas"-Klasse) für Leserlichkeit.
-- **Signature-Detail:** Headlines mit *split-letter Animation* – Buchstaben steigen beim Scroll einzeln wie hängende Bilder an ihre Position.
+- **Signature-Detail:** Werknummer, Titel und Material stehen wie auf einem Museumsschild direkt neben dem Bild. Die Überschriften sind ab dem ersten Moment lesbar.
 
 ### 3.3 Bildsprache
 
@@ -65,7 +65,22 @@ Zwei Welten, die den Wechsel zwischen Abend (Wohnen) und Tag (Landschaft) abbild
 
 ---
 
-## 4. Seitenstruktur: Der One-Pager in 8 Sektionen
+## 4. Seitenstruktur zum Launch (V1)
+
+**Ein Rundgang, zwei Einstiege:** Wer online ankommt, sieht zuerst eine bewohnbare Galerie. Wer vor einem Werk den Code scannt, landet direkt beim Original, nicht im Hero. Drei Aktionen haben feste Orte: **Verfügbarkeit prüfen** im Kopfbereich, **Werk ansehen** am Bild, **Werk anfragen** ausschließlich am verfügbaren Original. So konkurrieren nicht drei gleich laute Buttons auf jedem Bildschirm.
+
+| Station | Was Gäste sehen und tun |
+| --- | --- |
+| 1 · Ankommen | Ein einziges Foto zeigt Sitzplatz und Original im selben Bild. „Übernachte in einem Kunstwerk.“ Darunter: „Ferienwohnung mit Kunst von micinterart in Morsbach.“ Primär zum Kalender, sekundär per Textlink „Kunst entdecken“ zur Wand. Kein Vorspann. |
+| 2 · An der Wand | Ein beschriftetes Wandfoto verbindet Raum und Werke. Nummerierte Links mit Werktiteln darunter funktionieren auch ohne genaue Treffer auf dem Bild. Ein Satz erklärt, dass dieselben Werke vor Ort per QR erreichbar sind. |
+| 3 · Die Werke | Dunkle Galerie, am Desktop ein ruhiges Raster, mobil natürlich wischbare Karten mit Vor-/Zurück-Schaltflächen. Titel, Technik, Preis und Verkaufsstatus sind ohne Hover sichtbar. „Werk ansehen“ öffnet das Datenblatt. |
+| 4 · Der Aufenthalt | Helle Bildstrecke mit Schlafraum, Sauna, Terrasse und Fernsicht; dazu belegbare Angaben zu Gästezahl, Schlafplätzen und Preisbasis. „Verfügbarkeit prüfen“ öffnet den Kalender des benannten Anbieters. Keine zweite Kalenderpflege. |
+| 5 · Micaella | Porträt, Materialdetail und ein kurzes Zitat in ihrer eigenen Stimme. Ein Textlink führt zu den Workshops bei micinterart. |
+| 6 · Anreise und Kontakt | Stilisierte Karte, Anreise per Auto und Bahn als Text, direkter Kontakt, Impressum und Datenschutz. |
+
+**Mobil:** Normales vertikales Scrollen bleibt überall erhalten. Werkdetails öffnen aus der Galerie bildschirmfüllend, mit sichtbarem Schließen. Zurück führt zur selben Karte, per Tastatur auch zum auslösenden Link. Ein direkter QR-Aufruf ist eine eigenständige Seite mit dem Link „Alle Werke“. Inhalte bleiben bei reduzierter Bewegung vollständig sichtbar.
+
+### Ideenarchiv für den späteren Ausbau (kein V1-Leistungsumfang)
 
 Die Seite scrollt wie ein **Rundgang durch die Wohnung** – der Scrollverlauf = der Weg durch den Raum. Jede Sektion hat ein eigenes Animationsszenario.
 
@@ -128,7 +143,9 @@ Die Seite scrollt wie ein **Rundgang durch die Wohnung** – der Scrollverlauf =
 
 ---
 
-## 5. Animationssystem (das „Preisgekrönt"-Gefühl)
+## 5. Bewegung: Launch-Regel und spätere Optionen
+
+**V1:** Der Wechsel vom hellen Wohnraum zur dunklen Werkansicht ist der gestalterische Akzent. Höchstens eine kurze CSS-Einblendung pro Ansicht, bei reduzierter Bewegung keine. Keine Scroll-Umleitung, Warteanimation oder Pflichtgeste. Die folgende Tabelle ist ein Ideenpool für spätere Prototypen, keine Liste zu installierender Bibliotheken.
 
 
 | Effekt                                         | Technik                                                        | Einsatz                                                 |
@@ -161,11 +178,11 @@ flowchart TD
   B --> C["Werk-Unterseite opens /werke/{slug}"]
   C --> D["Infos: Titel, Jahr, Technik, Material, Format, Geschichte, Preis"]
   D --> E["Status: Verfuegbar"]
-  D --> F["Status: Verkauft / Im Raum"]
-  E --> G["Anfrage oder Direktkauf im Shop"]
+  D --> F["Status: Verkauft"]
+  E --> G["Werk bei Micaella anfragen"]
   F --> H["Aehnliche Werke vorschlagen"]
   G --> I["Konfirmation & Uebergabe vor Ort oder Versand"]
-  H --> J["Sammler-Liste / Newsletter"]
+  H --> J["Verfügbare Werke ansehen"]
 ```
 
 ### 6.1 Werks-Unterseiten (als Overlay im One-Pager, mit eigener URL)
@@ -179,19 +196,19 @@ Jedes Werk hat eine eigene, teilbare Adresse, z. B. `livinggallery-morsbach.de/w
 - Die Geschichte des Werks (2–4 Sätze, von der Künstlerin) – emotionaler Kaufauslöser
 - **„Dieses Werk hängt in der Living Gallery, Raum Nordwand"** – Ortsbezug als Unique Selling Point
 - Preis inkl. Hinweis auf Versicherung/Übergabe, Status-Badge
-- CTA: „Anfragen" / „Jetzt erwerben" (je nach gewähltem Shop) + „Weitere Werke von micinterart"
+- V1: „Werk anfragen“ übernimmt den Werktitel ins Formular. Bei verkauften Originalen steht stattdessen „Verfügbare Werke ansehen“. „Im Raum“ ist eine Ortsangabe, kein Verkaufsstatus.
 
 ### 6.2 Physische QR-Codes im Raum
 
 - Goldene, im Design integrierte Plättchen (Metall oder Messing-Etiquette) neben jedem Werk, mit klein gedrucktem Werk-Titel. Das Plättchen selbst ist Teil der Inszenierung, kein aufklebender Zettel.
-- **Dynamische QR-Codes** verwenden (nicht statisch): Die Codes zeigen immer auf `/werke/{slug}`. Tauscht die Künstlerin ein Werk aus, bleibt der Code an der Wand, nur der Inhalt der Seite ändert sich. Alternativ ein dauerhaftes Plättchen mit Aushang-Nummer.
-- Scan-Statistik pro Code (Wie viele Gäste haben sich welches Werk angesehen? = kostenlose Marktforschung für Preisgestaltung).
+- **Ein Schild gehört zu einem Werk.** Der Code verweist über einen eigenen kurzen QR-Pfad auf die dauerhafte Werkadresse. Beim Umhängen wandert das Schild mit; ein bereits geteilter Link zeigt nie plötzlich ein anderes Original. Vor der Serienfertigung einen Probedruck bei Tages- und Abendlicht scannen.
+- Aufrufe des QR-Pfads getrennt von normalen Werkaufrufen zählen. Das ist ein Näherungswert für Scans, keine Zahl eindeutiger Gäste.
 
 ### 6.3 Werkaufbau &amp; Verwaltung (CMS)
 
-- Ein leichtes Headless-CMS (z. B. Sanity, Strapi oder ein WordPress-Headless-Setup) für: Werke (Bilder, Daten, Status, Preis), „Gerade im Raum"-Ticker, Künstlerin-Texte, Verfügbarkeits-/Preisdaten der Fewo.
+- Ein Datensatz je Werk speist Karte, Werkseite und Wandbeschriftung: Titel, Bilder, Material, Maße, Geschichte, Preis, Verkaufsstatus und Hängeort. Bei wenigen Werken reicht eine strukturierte Datei mit einfacher Eingabemaske. Ein kleines CMS ist sinnvoll, wenn es Micaella die Pflege erleichtert. Test vor der Auswahl: ein Werk ohne Entwicklerhilfe als verkauft markieren und die Änderung veröffentlichen.
 - Statuswechsel „Verfügbar → Verkauft" in unter einer Minute, ohne Entwickler.
-- Integration mit dem bestehenden micinterart-Shop möglich: Entweder Kauf-Abwicklung komplett dort (Auschecken auf bekannter Domain) oder ein eigener, schlanker Checkout mit Stripe/PayPal in der Living-Gallery-Seite. Empfehlung für den Start: Anfrage-Flow („Werk anfragen") mit automatischer Mail an die Künstlerin – niedrigste Hürde, kein Rechtsaufwand für Widerruf/Versand-AGB auf der neuen Seite; späterer Ausbau zum echten Checkout möglich.
+- V1 versendet eine unverbindliche Anfrage an Micaella und bestätigt den Eingang. Vor dem Start klären, wie Angebot, Vertrag, Übergabe oder Versand anschließend erfolgen. Eine Shop-Anbindung ist eine spätere Entscheidung.
 
 ### 6.4 Ausbaustufe: 360°-Panorama-Tour „Betritt die Galerie" (Phase 2, sobald Fotos/Videos vorliegen)
 
@@ -209,7 +226,7 @@ Das Flagschiff des digitalen Rundgangs: ein **voll begehbares 360°-Panorama der
 
 - Aufnahme: 360°-Fotos pro Raum (Panoramakamera oder Fisheye-Rundumfotos) – idealerweise mit denselben Fotos/Videos wie das reguläre Fotoshooting, damit keine zweite Produktion nötig ist.
 - Viewer: **Marzipano** (leichtgewichtig, sehr gute Hotspot-Unterstützung) oder **Pannellum**; für maximale Kontrolle **three.js** mit custom Kamera-Animation. Einbettung als eine der Sektionen des One-Pagers, kein externer Virtual-Tour-Dienst (kein Branding von Drittanbietern, volle Design-Kontrolle).
-- Hotspots an die CMS-Werke gekoppelt: Werkt ein Werk aus (verkauft/ausgehängt), verschwindet sein Pin in der Tour automatisch – die Tour bleibt ohne Pflege aktuell.
+- Hotspots beziehen Werkdaten aus derselben Quelle wie die Galerie. Nach einem Wechsel der Hängung auch das Panoramafoto prüfen: Ein geänderter Pin allein ersetzt kein abgebildetes Werk.
 - Performance: Panoramen als Kachel-Tiles (Equirectangular, progressive Loading), Startansicht niedrig aufgelöst; Mobile nutzt Touch-Swipe statt Maus-Parallax, `prefers-reduced-motion` schaltet die Flug-Animation auf einen sanften Crossfade.
 - Aufwand Phase 2: ca. 2–4 Wochen zusätzlich, Material-kostenlos, wenn im selben Shooting mit produziert wird.
 
@@ -222,11 +239,11 @@ Das Flagschiff des digitalen Rundgangs: ein **voll begehbares 360°-Panorama der
 ### 7.1 Empfohlener Stack (Agentur-Niveau, wartbar)
 
 - **Framework:** Astro oder Next.js (SSR/SSG für SEO + Schnelligkeit)
-- **Animationen:** GSAP (ScrollTrigger, Flip, QuickTo) + Lenis
+- **Animationen:** V1 nutzt CSS; zusätzliche Bibliotheken erst für einen getesteten Ausbau aus Kapitel 5.
 - **360°-Viewer (Phase 2):** Marzipano oder Pannellum (Hotspot-Tour), optional three.js für die Kamera-Flüge zum Werk
 - **CMS:** Sanity/Strapi (Werke &amp; Inhalte) – Alternativ: einfache JSON-Verwaltung, wenn nur \~10 Werke
 - **Hosting:** Vercel / Netlify / Cloudflare Pages (free tier reicht initial)
-- **Buchung:** Deep-Link/Embed der bestehenden Fewo-Plattform (FeWo-direkt, Airbnb, eigene Buchungsstrecke)
+- **Buchung:** V1 verlinkt den bestehenden Kalender; verbindliche Preise und freie Termine kommen vom Anbieter.
 - **Bilder:** Format AVIF/WebP, responsive srcset, Blur-Up-Platzhalter
 
 ### 7.2 SEO &amp; Auffindbarkeit
@@ -244,6 +261,8 @@ Das Flagschiff des digitalen Rundgangs: ein **voll begehbares 360°-Panorama der
 ---
 
 ## 8. Vorbilder &amp; Inspiration (nicht kopieren)
+
+Für das erste Styleboard sind die drei persönlichen Referenzen aus [vorlagen.md](vorlagen.md) maßgeblich: [Thomas Schweighofer](https://thomasschweighofer.net/), [Sally Forth](https://sallyforth.de/) und [Rufino Visuals](https://rufinovisuals.de/home). Übertragen werden sollen die Bildwirkung und der Mut zur Reduktion, nicht ein bestimmter Cursor oder Übergang. Prüfstein: Wirkt das erste Standbild auch ohne Animation wie *diese* Wohnung und *diese* Galerie?
 
 Die Seite orientiert sich an der Klasse dieser Referenzen, übersetzt sie aber in die eigene Geschichte „Kunst, in der man schläft":
 
@@ -276,7 +295,11 @@ Die Seite orientiert sich an der Klasse dieser Referenzen, übersetzt sie aber i
 - Kleinere Studio/Agentur mit Awwwards-Ambition: ca. 12.000–25.000 €
 - Schlanke Startversion (Konzept wie oben, aber Galerie als Swipe statt Pinned Horizontal, kein Custom-Cursor): ca. 3.500–6.000 € – später ausbaufähig.
 
-**Empfehlung für den Start:** Die schlanke Version mit allen „Story"-Elementen (Ticker, Wand-Panorama, QR-System, Werks-Overlays), aber Performance-freundlich animiert. Der „Wow"-Effekt entsteht hier zu 80 % durch Konzept (Kunst im Raum + QR-Loop), nicht durch teuerste Technik.
+**Planungsziel:** Rund acht Wochen für V1, sofern Fotos, Werkdaten, Kalenderlink und Freigaben vorliegen. Die Spannen sind Orientierungswerte, kein Angebot. 360°-Tour, Newsletter, Checkout und die Effekte aus dem Ideenarchiv werden separat entschieden.
+
+**Abnahme vor dem Druck:** Auf einem Smartphone vom Hero den Kalender erreichen; vom Probeschild das richtige Werk öffnen und eine Testanfrage bis ins Postfach verfolgen. Mit Tastatur eine Galerie-Karte öffnen und wieder dorthin zurückkehren. Ein verkauftes Werk muss über seinen alten QR-Link erreichbar bleiben, ohne Anfrage-Button.
+
+**Erfolg ab Launch:** Kalenderklicks, Klicks auf „Werk ansehen“, Zugriffe über QR-Pfade und erfolgreich übermittelte Werkanfragen je Werk getrennt zählen. Für die Anfragequote erfolgreiche Anfragen durch Detailaufrufe verfügbarer Werke teilen. Kalenderklicks nicht als Buchungen ausweisen. Nur aggregierte Zahlen auswerten, keine Formularinhalte an die Analyse senden; Rechtsgrundlage und gegebenenfalls Einwilligung vor Aktivierung klären.
 
 ---
 
@@ -285,7 +308,7 @@ Die Seite orientiert sich an der Klasse dieser Referenzen, übersetzt sie aber i
 - [ ] Professionelle Fotos: jede Wand mit Werken im Kontext, Terrasse, Sauna, Schlafraum, Fernsicht, Atelier, Portrait der Künstlerin
 - [ ] Für Phase 2 direkt mit planen: 360°-Aufnahmen aller Räume (Panoramakamera/Fisheye), damit keine zweite Produktion nötig wird
 - [ ] Liste aller aktuell hängenden Werke: Titel, Jahr, Technik, Format, Preis, Status, Geschichte je 2–4 Sätze
-- [ ] Entscheidung: Kauf über bestehenden micinterart-Shop oder Anfrage-Flow
+- [ ] Empfängerin der Werkanfragen, Bestätigungstext und Ablauf bis zu Übergabe oder Versand festlegen
 - [ ] Buchungslink/-kalender der Fewo (Plattform oder eigene Strecke)
 - [ ] Texte: Wohnung, Künstlerin, Lage (kurz und markig, Deutsch mit englischer Untermenge für internationale Gäste – Toggle DE/EN)
 - [ ] Logos/Wortmarke „Living Gallery" (Empfehlung: minimale Wortmarke + goldenes QR-Signet als Zweitelement)

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-label="Ein smaragdgrüner Blattfächer öffnet sich diagonal über dunklem Grund, von hellen Einschnitten und blauen Schatten gegliedert.">
+  <defs>
+    <linearGradient id="night" x2="1" y2="1"><stop stop-color="#0d242d"/><stop offset="1" stop-color="#102f28"/></linearGradient>
+    <linearGradient id="blade" x1="0" y1="1" x2=".85" y2="0"><stop stop-color="#076349"/><stop offset=".58" stop-color="#148d68"/><stop offset="1" stop-color="#65bc86"/></linearGradient>
+    <pattern id="etch" width="9" height="17" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M2 0v13m4-8v9" stroke="#bde5a7" opacity=".4"/></pattern>
+    <filter id="pulp"><feTurbulence type="fractalNoise" baseFrequency=".48" numOctaves="3" stitchTiles="stitch"/></filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#night)"/>
+  <path d="M800 104C632 188 533 375 542 525c8 139 113 246 258 285V682c-102-52-141-109-143-192-2-93 52-204 143-282z" fill="#d5dfb8"/>
+  <path d="M800 139C655 230 581 387 592 529c9 108 94 203 208 248" fill="none" stroke="#8da793" stroke-width="3"/>
+  <path d="M0 13c144 50 211 144 216 315C141 163 78 144 0 137z" fill="#265361"/><path d="M0 44q139 59 187 202Q119 117 0 87z" fill="#386773"/>
+  <path d="M-32 995C76 840 107 752 142 579c20-101 46-229 137-365-26 125-23 214-28 288C326 338 413 137 578 29c-64 80-105 182-111 238 60-84 129-146 220-183-31 104-142 280-294 412 121-68 226-106 363-111-92 121-253 233-437 297 138-12 243-7 363 43-151 71-285 85-494 59L51 1017z" fill="url(#blade)"/>
+  <path d="M22 997c63-138 114-234 173-322 69-103 159-220 229-331S543 163 635 116C524 217 473 332 381 468 269 632 157 742 88 926l-29 74z" fill="#094e43"/>
+  <path d="M113 838q83-125 149-185c80-73 158-120 268-177-131 93-216 160-282 227z" fill="#a4d28c"/>
+  <path d="M195 688c13-118 38-217 93-323-36 112-39 179-39 240z" fill="#c0dca2"/><path d="M295 535c36-158 112-314 212-421-73 113-145 263-158 344z" fill="url(#etch)"/>
+  <path d="M246 733q142-56 321-27-174-4-288 50z" fill="#40895c"/><path d="M362 605q185-113 355-192c-110 73-210 148-320 194z" fill="url(#etch)"/>
+  <g fill="none" stroke="#d3e5ae" stroke-linecap="round"><path d="M31 1001C107 804 218 648 338 485S529 199 639 118" stroke-width="5"/><path d="M150 758q40-137 68-269m-33 210q48-181 61-291m29 165q68-125 142-219m-71 134q109-94 211-155M198 705q141-104 311-163m-351 222q107-27 246-27" stroke-width="1.8"/></g>
+  <path d="M480 1000c70-94 177-158 320-187v187z" fill="#224c59"/><path d="M546 1000q99-111 254-158m-208 158q94-97 208-135m-163 135 163-113" stroke="#59817b" fill="none" stroke-width="2"/>
+  <rect width="800" height="1000" filter="url(#pulp)" opacity=".12"/>
+</svg>

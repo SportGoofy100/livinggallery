@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 760" role="img" aria-labelledby="title desc">
+  <title id="title">Stilisierter Grundriss der Living Gallery Wohnung</title>
+  <desc id="desc">Sauber gezeichneter Grundriss mit Terrasse, Wohnzimmer, Flur, Schlafzimmer, Küche, Dusche, WC und Abstellkammer.</desc>
+  <defs>
+    <style>
+      .outline{fill:#fbfaf5;stroke:#24211e;stroke-width:8;stroke-linejoin:round}
+      .room{fill:#f3eee3;stroke:#3a352f;stroke-width:4}
+      .wet{fill:#e7efe8}
+      .terrace{fill:#f1e7dd}
+      .door{fill:none;stroke:#6f665d;stroke-width:3;stroke-linecap:round}
+      .label{font:600 26px 'Segoe UI',sans-serif;fill:#1f1b17;letter-spacing:.02em}
+      .sub{font:500 21px 'Segoe UI',sans-serif;fill:#50473f}
+    </style>
+  </defs>
+
+  <rect class="outline" x="40" y="40" width="920" height="680" rx="8" />
+
+  <rect class="room terrace" x="70" y="90" width="220" height="580" rx="6" />
+  <text class="label" x="180" y="385" text-anchor="middle">Terrasse</text>
+
+  <rect class="room" x="290" y="90" width="420" height="390" rx="6" />
+  <text class="label" x="500" y="300" text-anchor="middle">Wohnzimmer</text>
+
+  <rect class="room" x="290" y="480" width="200" height="190" rx="6" />
+  <text class="label" x="390" y="590" text-anchor="middle">Schlafzimmer</text>
+
+  <rect class="room" x="490" y="480" width="220" height="190" rx="6" />
+  <text class="label" x="600" y="590" text-anchor="middle">Küche</text>
+
+  <rect class="room" x="710" y="90" width="220" height="260" rx="6" />
+  <text class="label" x="820" y="220" text-anchor="middle">Flur</text>
+
+  <rect class="room wet" x="710" y="350" width="110" height="160" rx="6" />
+  <text class="sub" x="765" y="435" text-anchor="middle">Dusche</text>
+
+  <rect class="room wet" x="820" y="350" width="110" height="160" rx="6" />
+  <text class="sub" x="875" y="435" text-anchor="middle">WC</text>
+
+  <rect class="room" x="710" y="510" width="220" height="160" rx="6" />
+  <text class="sub" x="820" y="595" text-anchor="middle">Abstellkammer</text>
+
+  <path class="door" d="M290 260h-24" />
+  <path class="door" d="M710 250h24" />
+  <path class="door" d="M710 570h24" />
+  <path class="door" d="M820 510v-20" />
+
+  <circle cx="266" cy="260" r="5" fill="#6f665d" />
+  <circle cx="734" cy="250" r="5" fill="#6f665d" />
+  <circle cx="734" cy="570" r="5" fill="#6f665d" />
+  <circle cx="820" cy="490" r="5" fill="#6f665d" />
+</svg>

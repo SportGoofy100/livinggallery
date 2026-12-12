@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f2eb">
+  <meta name="description" content="Die Living Gallery Morsbach verbindet eine Ferienwohnung im Bergischen Land mit der Mixed-Media-Kunst von Micaella Cervinscaia.">
+  <title>Living Gallery Morsbach · Wohnen mit Kunst</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="/script.js"></script>
+</head>
+<body id="oben">
+  <a class="skip" href="#inhalt">Zum Inhalt</a>
+  <header class="mast wrap">
+    <a href="#oben" class="brand" aria-label="Living Gallery Morsbach, zum Anfang"><span class="monogram" aria-hidden="true"></span><span>Living Gallery<small>Morsbach</small></span></a>
+    <nav aria-label="Hauptnavigation"><a href="#wand">Hängung</a><a href="#werke">Werke</a><a href="#grundriss">Grundriss</a><a href="#kuenstlerin">Künstlerin</a></nav>
+  </header>
+  <main id="inhalt" tabindex="-1">
+    <section class="hero wrap" aria-labelledby="titel">
+      <div class="edition"><span>LG—01 &nbsp; / &nbsp; Aktuelle Hängung</span><span>Morsbach · Bergisches Land</span></div>
+      <div class="intro"><p class="kicker">Ferienwohnung × Galerie</p><h1 id="titel">Kunst <em>bewohnen.</em></h1>
+        <p class="lead">Zwei Werke der Reihe „Pure Expression“ treffen auf „Naturzauber“ und „Zauberwald“. Vier Originale von Micaella Cervinscaia, zurzeit in Morsbach zu sehen.</p>
+        <div class="actions"><a class="book" href="#wand">Zur aktuellen Hängung <span aria-hidden="true">↓</span></a></div>
+      </div>
+      <figure class="poster"><div class="room"><img src="/assets/pure-expression-i.jpg" width="1500" height="1000" alt="Pure Expression I von Micaella Cervinscaia"></div><figcaption><span>Fig. 01 / Pure Expression I</span><span>Micaella Cervinscaia</span></figcaption></figure>
+    </section>
+    <section id="wand" class="wall-section wrap" aria-labelledby="wand-titel">
+      <div><p class="kicker">01 / Die Hängung</p><h2 id="wand-titel">An der <em>Wand.</em></h2>
+        <ol class="wall-key"><li><a href="#werk-pure-expression-i"><span>01</span> Pure Expression I</a></li><li><a href="#werk-pure-expression-ii"><span>02</span> Pure Expression II</a></li><li><a href="#werk-naturzauber"><span>03</span> Naturzauber</a></li><li><a href="#werk-zauberwald"><span>04</span> Zauberwald</a></li></ol>
+      </div>
+      <figure><div class="triptych"><a href="#werk-pure-expression-i" aria-label="Pure Expression I ansehen"><img src="/assets/pure-expression-i.jpg" alt="" loading="lazy"><b>01</b></a><a href="#werk-pure-expression-ii" aria-label="Pure Expression II ansehen"><img src="/assets/pure-expression-ii.jpg" alt="" loading="lazy"><b>02</b></a><a href="#werk-naturzauber" aria-label="Naturzauber ansehen"><img src="/assets/naturzauber.jpg" alt="" loading="lazy"><b>03</b></a><a href="#werk-zauberwald" aria-label="Zauberwald ansehen"><img src="/assets/zauberwald.jpg" alt="" loading="lazy"><b>04</b></a></div><figcaption><span>Fig. 02 / Werkgruppe</span><span>Aktuelle Hängung</span></figcaption></figure>
+    </section>
+    <section id="werke" class="night band" aria-labelledby="werke-titel"><div class="wrap">
+      <p class="kicker">02 / Werkschau</p><div class="gallery-head"><div><h2 id="werke-titel">Die <em>Werke.</em></h2></div><div class="controls"><button type="button" id="prev-work" aria-controls="works" aria-label="Vorheriges Werk">←</button><button type="button" id="next-work" aria-controls="works" aria-label="Nächstes Werk">→</button></div></div>
+      <div id="works" role="region" aria-label="Ausgestellte Werke" tabindex="0"></div><noscript><p>Für die Werkdetails bitte JavaScript aktivieren.</p></noscript>
+    </div></section>
+    <section id="grundriss" class="wrap spread band" aria-labelledby="plan-title"><div><p class="kicker">03 / Die Wohnung</p><h2 id="plan-title">Der <em>Grundriss.</em></h2><p>Stilisiert neu gezeichnet für eine klare Lesbarkeit. Die Raumstruktur entspricht dem vorhandenen Plan.</p><a class="line-link" href="/Grundriss.jpg">Originalplan öffnen ↗</a></div><figure><div class="plan-image plan-clean"><img src="/assets/grundriss-clean.svg" width="1000" height="760" loading="lazy" alt="Stilisierter Grundriss mit Terrasse, Wohnzimmer, Flur, Schlafzimmer, Küche, Dusche, WC und Abstellkammer"></div><figcaption>Fig. 03 / Stilisierter Grundriss</figcaption></figure></section>
+    <section id="kuenstlerin" class="artist band"><div class="wrap spread"><div><p class="kicker">04 / micinterart</p><h2>Micaella <em>Cervinscaia.</em></h2></div><div><p>Holz gibt ihren Arbeiten Tiefe, Acryl setzt Farbe, Blattgold fängt das Licht. Micaella verbindet diese Materialien mit plastischen Elementen zu Mixed-Media-Werken.</p><a class="line-link" href="https://micinterart.de/">Atelier &amp; Workshops bei micinterart ↗</a></div></div></section>
+  </main>
+  <footer class="wrap"><span>Living Gallery Morsbach</span><nav aria-label="Rechtliches bei micinterart"><a href="https://micinterart.de/impressum/">Impressum (extern)</a><a href="https://micinterart.de/datenschutzerklaerung/">Datenschutz (extern)</a></nav></footer>
+  <dialog id="work-dialog" aria-label="Werkdetail"><div class="dialog-bar"><span>Living Gallery / Werkschau</span><form method="dialog"><button type="submit" id="close-work" autofocus aria-label="Werkdetail schließen">×</button></form></div></dialog>
+  <script>document.querySelector('#work-dialog').insertAdjacentHTML('beforeend','<div id="work-content"></div>');</script>
+</body>
+</html>
