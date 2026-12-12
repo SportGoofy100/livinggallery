@@ -1,6 +1,6 @@
 [
-  {"slug":"pure-expression-i","title":"Pure Expression I","image":"/assets/pure-expression-i.jpg","alt":"Pure Expression I von Micaella Cervinscaia, Gesamtaufnahme","width":1500,"height":1000},
-  {"slug":"pure-expression-ii","title":"Pure Expression II","image":"/assets/pure-expression-ii.jpg","alt":"Pure Expression II von Micaella Cervinscaia, Gesamtaufnahme","width":1500,"height":1000},
-  {"slug":"naturzauber","title":"Naturzauber","image":"/assets/naturzauber.jpg","alt":"Naturzauber von Micaella Cervinscaia, Frontalansicht","width":1166,"height":972},
-  {"slug":"zauberwald","title":"Zauberwald","image":"/assets/zauberwald.jpg","alt":"Zauberwald von Micaella Cervinscaia, Gesamtaufnahme","width":1500,"height":1000}
+  {"slug":"pure-expression-i","title":"Pure Expression I","year":2025,"dimensionsCm":[38.5,100.3,1],"image":"/assets/pure-expression-i.jpg","alt":"Pure Expression I von Micaella Cervinscaia, Gesamtaufnahme","width":1500,"height":1000},
+  {"slug":"pure-expression-ii","title":"Pure Expression II","year":2025,"dimensionsCm":[40,79,0.6],"image":"/assets/pure-expression-ii.jpg","alt":"Pure Expression II von Micaella Cervinscaia, Gesamtaufnahme","width":1500,"height":1000},
+  {"slug":"naturzauber","title":"Naturzauber","year":2026,"dimensionsCm":[80,80,2],"image":"/assets/naturzauber.jpg","alt":"Naturzauber von Micaella Cervinscaia, Frontalansicht","width":1166,"height":972},
+  {"slug":"zauberwald","title":"Zauberwald","year":2025,"dimensionsCm":[50,70,2],"image":"/assets/zauberwald.jpg","alt":"Zauberwald von Micaella Cervinscaia, Gesamtaufnahme","width":1500,"height":1000}
 ]

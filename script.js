@@ -31,6 +31,12 @@ function renderRoute() {
   if (work) {
     layout.append(picture(work));
     body.prepend(element('p', 'Micaella Cervinscaia', 'kicker'));
+    body.append(element('p', 'Material: Mixed Media'));
+    if (work.year) body.append(element('p', `Jahr: ${work.year}`));
+    if (work.dimensionsCm) {
+      const size = work.dimensionsCm.map(value => value.toLocaleString('de-DE')).join(' × ');
+      body.append(element('p', `Maße (H × B × T): ${size} cm`));
+    }
     body.append(element('p', 'Aktuell ausgestellt in der Living Gallery Morsbach.'));
     if (work.status !== 'Verkauft') {
       const study = work.status === 'Studie';

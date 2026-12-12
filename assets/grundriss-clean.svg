@@ -1,51 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 760" role="img" aria-labelledby="title desc">
-  <title id="title">Stilisierter Grundriss der Living Gallery Wohnung</title>
-  <desc id="desc">Sauber gezeichneter Grundriss mit Terrasse, Wohnzimmer, Flur, Schlafzimmer, Küche, Dusche, WC und Abstellkammer.</desc>
-  <defs>
-    <style>
-      .outline{fill:#fbfaf5;stroke:#24211e;stroke-width:8;stroke-linejoin:round}
-      .room{fill:#f3eee3;stroke:#3a352f;stroke-width:4}
-      .wet{fill:#e7efe8}
-      .terrace{fill:#f1e7dd}
-      .door{fill:none;stroke:#6f665d;stroke-width:3;stroke-linecap:round}
-      .label{font:600 26px 'Segoe UI',sans-serif;fill:#1f1b17;letter-spacing:.02em}
-      .sub{font:500 21px 'Segoe UI',sans-serif;fill:#50473f}
-    </style>
-  </defs>
-
-  <rect class="outline" x="40" y="40" width="920" height="680" rx="8" />
-
-  <rect class="room terrace" x="70" y="90" width="220" height="580" rx="6" />
-  <text class="label" x="180" y="385" text-anchor="middle">Terrasse</text>
-
-  <rect class="room" x="290" y="90" width="420" height="390" rx="6" />
-  <text class="label" x="500" y="300" text-anchor="middle">Wohnzimmer</text>
-
-  <rect class="room" x="290" y="480" width="200" height="190" rx="6" />
-  <text class="label" x="390" y="590" text-anchor="middle">Schlafzimmer</text>
-
-  <rect class="room" x="490" y="480" width="220" height="190" rx="6" />
-  <text class="label" x="600" y="590" text-anchor="middle">Küche</text>
-
-  <rect class="room" x="710" y="90" width="220" height="260" rx="6" />
-  <text class="label" x="820" y="220" text-anchor="middle">Flur</text>
-
-  <rect class="room wet" x="710" y="350" width="110" height="160" rx="6" />
-  <text class="sub" x="765" y="435" text-anchor="middle">Dusche</text>
-
-  <rect class="room wet" x="820" y="350" width="110" height="160" rx="6" />
-  <text class="sub" x="875" y="435" text-anchor="middle">WC</text>
-
-  <rect class="room" x="710" y="510" width="220" height="160" rx="6" />
-  <text class="sub" x="820" y="595" text-anchor="middle">Abstellkammer</text>
-
-  <path class="door" d="M290 260h-24" />
-  <path class="door" d="M710 250h24" />
-  <path class="door" d="M710 570h24" />
-  <path class="door" d="M820 510v-20" />
-
-  <circle cx="266" cy="260" r="5" fill="#6f665d" />
-  <circle cx="734" cy="250" r="5" fill="#6f665d" />
-  <circle cx="734" cy="570" r="5" fill="#6f665d" />
-  <circle cx="820" cy="490" r="5" fill="#6f665d" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 2 581 482" role="img" aria-labelledby="title desc">
+  <title id="title">Grundriss der Living Gallery Morsbach</title>
+  <desc id="desc">Links die Terrasse, rechts das Wohnzimmer mit Dusche und Abstellkammer an der oberen Wand. Unten liegen Schlafzimmer, Flur, Küche und WC.</desc>
+  <g fill="#fcfaf5">
+    <path d="M293 23H503V352H293Z M10 356H528V415H382V436H294V465H10Z"/>
+    <path fill="#e2e8dc" stroke="#858b7b" stroke-width="1.6" d="M20 16H286V350H19Z"/>
+    <path fill="#e9efeb" d="M301 30H490V97H438V111H301Z M387 362H512V408H387Z"/>
+  </g>
+  <g fill="#343733">
+    <path d="M286 16H556V39H516V126H490V98H478V84H490V30H301V43H286Z M286 77H301V111H391V123H301V130H286Z M438 30H444V123H431V111H438Z"/>
+    <path d="M286 201H301V240H286Z M286 277H301V292H286Z M286 325H301V342H313V363H238V350H286Z M490 161H516V165H556V178H516V342H556V363H535V466H521V363H360V342H490Z M478 211H490V236H478Z"/>
+    <path d="M3 350H193V363H181V413H171V363H17V390H3Z M3 438H17V459H171V451H181V467H17V470H3Z M234 459H286V407H301V430H380V363H387V407H521V417H387V442H301V470H286V467H234Z"/>
+  </g>
+  <g fill="none" stroke="#80877d" stroke-width="1.4">
+    <path d="M291 43V77M297 43V77M291 130V201M297 130V201M291 292V325M297 292V325M7 390V438M13 390V438"/>
+    <path d="M301 275H333A35 35 0 0 0 301 241 M315 342V309A45 45 0 0 1 360 342 M193 363V398A45 45 0 0 0 238 363 M171 450H131A40 40 0 0 1 171 414 M431 111V85A40 40 0 0 0 392 111 M516 160H554A39 39 0 0 0 516 127"/>
+    <path d="M153 350V326L179 300H244L273 325V350"/>
+  </g>
+  <g fill="#292e29" font-family="Arial, sans-serif" font-size="15" text-anchor="middle">
+    <text x="154" y="244">Terrasse</text><text x="398" y="219">Wohnzimmer</text><text x="369" y="69">Dusche</text>
+    <text x="467" y="52" font-size="10">Abstell-<tspan x="467" dy="12">kammer</tspan></text>
+    <text x="94" y="410">Schlafzimmer</text><text x="235" y="425">Flur</text><text x="340" y="399">Küche</text><text x="451" y="390">WC</text>
+  </g>
 </svg>
