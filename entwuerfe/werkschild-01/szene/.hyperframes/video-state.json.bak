@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "historyId": "6145720b-b795-4b20-b72b-340087e08874",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "detail.jpg": {
+      "hash": "97e482ebc833152848cdb2e284bd3bbc92a41897a6eb39a0703e8e41b6c88ec3",
+      "content": "C:\\Users\\PC\\.cache\\hyperframes\\history\\6145720b-b795-4b20-b72b-340087e08874\\blobs\\97\\97e482ebc833152848cdb2e284bd3bbc92a41897a6eb39a0703e8e41b6c88ec3"
+    },
+    "index.html": {
+      "hash": "ef3ba7bf075a45000621a411352a14a657cac780e8a68ca969a147bdad2c9117",
+      "content": "C:\\Users\\PC\\.cache\\hyperframes\\history\\6145720b-b795-4b20-b72b-340087e08874\\blobs\\ef\\ef3ba7bf075a45000621a411352a14a657cac780e8a68ca969a147bdad2c9117"
+    },
+    "montserrat.ttf": {
+      "hash": "498dc34d0fa45288e0ac5345bd385c98bf81c56ee70209aacfb4a22a6510697c",
+      "content": "C:\\Users\\PC\\.cache\\hyperframes\\history\\6145720b-b795-4b20-b72b-340087e08874\\blobs\\49\\498dc34d0fa45288e0ac5345bd385c98bf81c56ee70209aacfb4a22a6510697c"
+    },
+    "stimme.wav": {
+      "hash": "fe52dfc190feeb20defb1cbfa4a7e02148287421c914526ae470d2df54963ba0",
+      "content": "C:\\Users\\PC\\.cache\\hyperframes\\history\\6145720b-b795-4b20-b72b-340087e08874\\blobs\\fe\\fe52dfc190feeb20defb1cbfa4a7e02148287421c914526ae470d2df54963ba0"
+    },
+    "werk.jpg": {
+      "hash": "8df2ceaa78d773896aa9a4f30a1d707243fae7b0bf22555c785277b45030fed1",
+      "content": "C:\\Users\\PC\\.cache\\hyperframes\\history\\6145720b-b795-4b20-b72b-340087e08874\\blobs\\8d\\8df2ceaa78d773896aa9a4f30a1d707243fae7b0bf22555c785277b45030fed1"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "630c0585-95d1-4a10-a228-70250bab7ea0",
+      "completedAt": 1797273504539,
+      "output": "C:\\Users\\PC\\OneDrive\\Dokumente\\micinterart\\GitHub\\livinggallery\\entwuerfe\\werkschild-01\\Werkschild.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  }
+}

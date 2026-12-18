@@ -93,3 +93,138 @@ async function loadWorks() {
   }
 }
 loadWorks();
+
+const roomGallery = document.querySelector('#room-gallery');
+const roomSlides = roomGallery.querySelector('.room-slides');
+const livingPhotos = [...roomSlides.children];
+const kitchenViews = ['Die Küchenzeile', 'Im Durchgang', 'An der Arbeitsfläche', 'Blick in den Flur', 'Entlang der Zeile', 'Am Hängeschrank'];
+function roomPhoto(src, alt) {
+  const figure = document.createElement('figure');
+  const image = new Image();
+  image.loading = 'lazy';
+  image.src = src;
+  image.alt = alt;
+  figure.append(image);
+  return figure;
+}
+const livingDoor = roomPhoto('/assets/kueche-1.jpg', 'Blick vom Wohnzimmer durch die offene Tür in die Küche');
+livingPhotos.push(livingDoor);
+const kitchenPhotos = kitchenViews.map((title, index) => roomPhoto(`/assets/kueche-${index + 2}.jpg`, `Küche: ${title}`));
+const hallViews = ['Am Bücherregal', 'Kunst im Flur'];
+const hallPhotos = ['/assets/flur-1.jpg', '/assets/flur-2.jpg'].map((src, index) => roomPhoto(src, `Flur: ${hallViews[index]}`));
+function addDoor(figure, label, destination, arrival, x, y, arrow = '↑') {
+  figure.classList.add('door-photo');
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'door-link';
+  button.textContent = `${arrow} ${label}`;
+  button.style.left = `${x}%`;
+  button.style.top = `${y}%`;
+  button.addEventListener('click', () => {
+    selectRoom(destination, arrival);
+    stops[arrival].focus();
+  });
+  figure.append(button);
+}
+addDoor(kitchenPhotos[1], 'Zum Wohnzimmer', 'living', 0, 24, 64, '←');
+const wcLabel = document.createElement('span');
+wcLabel.className = 'wc-label';
+wcLabel.textContent = 'WC';
+kitchenPhotos[1].append(wcLabel);
+kitchenPhotos[1].querySelector('img').alt = 'Blick aus der Küche: Links geht es ins Wohnzimmer, die geschlossene Tür geradeaus führt zum WC.';
+addDoor(kitchenPhotos[3], 'Zum Flur', 'hall', 0, 75, 47);
+addDoor(kitchenPhotos[4], 'Zum Flur', 'hall', 0, 45, 47);
+addDoor(livingDoor, 'Zur Küche', 'kitchen', 0, 53, 50);
+let photos, viewNames, stops;
+let photoIndex = 0;
+const livingViews = ['Vom Eingang', 'An der Sofawand', 'In der Sofaecke', 'Am Fenster', 'An der Kommode', 'Vom Esstisch', 'Blick in die Küche'];
+function makeStop(title, index) {
+  const stop = document.createElement('button');
+  stop.type = 'button';
+  stop.title = title;
+  stop.setAttribute('aria-label', `Ansicht ${index + 1}: ${stop.title}`);
+  stop.addEventListener('click', () => showPhoto(index - photoIndex));
+  roomGallery.querySelector('.tour-stops').append(stop);
+  return stop;
+}
+function showPhoto(step) {
+  photoIndex = (photoIndex + step + photos.length) % photos.length;
+  roomGallery.classList.toggle('portrait-photos', photos !== livingPhotos || photos[photoIndex] === livingDoor);
+  roomSlides.style.setProperty('--slide-offset', step < 0 ? '-2%' : '2%');
+  photos.forEach((photo, index) => { photo.hidden = index !== photoIndex; });
+  stops.forEach((stop, index) => stop.setAttribute('aria-current', String(index === photoIndex)));
+  roomGallery.querySelector('.tour-index').textContent = `${String(photoIndex + 1).padStart(2, '0')} / ${String(photos.length).padStart(2, '0')}`;
+  roomGallery.querySelector('.tour-view').textContent = viewNames[photoIndex];
+}
+document.querySelectorAll('.room-zone').forEach(zone => zone.addEventListener('click', openRoom));
+function selectRoom(key, arrival = 0) {
+  const rooms = {living: ['Wohnzimmer', livingPhotos, livingViews], kitchen: ['Küche', kitchenPhotos, kitchenViews], hall: ['Flur', hallPhotos, hallViews]};
+  const [title, nextPhotos, nextViews] = rooms[key];
+  photos = nextPhotos;
+  viewNames = nextViews;
+  roomSlides.replaceChildren(...photos);
+  roomGallery.querySelector('.tour-stops').replaceChildren();
+  stops = viewNames.map(makeStop);
+  roomGallery.querySelector('#room-title').textContent = title;
+  photoIndex = arrival;
+  showPhoto(0);
+}
+function openRoom(event) {
+  const roomZone = event.currentTarget;
+  selectRoom(roomZone.classList.contains('kitchen-zone') ? 'kitchen' : roomZone.dataset.room || 'living');
+  const plan = roomZone.parentElement.querySelector('img');
+  const start = plan.getBoundingClientRect();
+  const room = roomZone.getBoundingClientRect();
+  roomGallery.showModal();
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches || !plan.animate) return;
+
+  const landing = roomSlides.getBoundingClientRect();
+  const centerX = room.left + room.width / 2;
+  const centerY = room.top + room.height / 2;
+  const travelX = landing.left + landing.width / 2 - centerX;
+  const travelY = landing.top + landing.height / 2 - centerY;
+  const zoom = Math.max(landing.width / room.width, landing.height / room.height) * 1.18;
+  const flight = plan.cloneNode(false);
+  flight.className = 'room-flight';
+  flight.alt = '';
+  flight.removeAttribute('loading');
+  Object.assign(flight.style, {left: `${start.left}px`, top: `${start.top}px`, width: `${start.width}px`, height: `${start.height}px`, transformOrigin: `${centerX - start.left}px ${centerY - start.top}px`});
+  roomGallery.classList.add('flying');
+  roomGallery.append(flight);
+  const camera = flight.animate([
+    {transform: 'none', opacity: 1},
+    {transform: `translate(${travelX * .78}px, ${travelY * .78}px) scale(${zoom ** .70})`, opacity: 1, offset: .54},
+    {transform: `translate(${travelX}px, ${travelY}px) perspective(1400px) rotateX(12deg) scale(${zoom})`, opacity: 0}
+  ], {duration: 1050, easing: 'cubic-bezier(.4,0,.18,1)', fill: 'both'});
+  const finishFlight = () => {
+    roomGallery.removeEventListener('close', finishFlight);
+    camera.cancel();
+    flight.remove();
+    roomGallery.classList.remove('flying');
+  };
+  camera.onfinish = finishFlight;
+  roomGallery.addEventListener('close', finishFlight, {once: true});
+}
+roomGallery.querySelectorAll('[data-step]').forEach(button => {
+  button.addEventListener('click', () => showPhoto(Number(button.dataset.step)));
+});
+roomGallery.addEventListener('keydown', event => {
+  if (event.key === 'Escape') {
+    event.preventDefault();
+    roomGallery.close();
+    return;
+  }
+  if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+  event.preventDefault();
+  showPhoto(event.key === 'ArrowLeft' ? -1 : 1);
+});
+let touchStart;
+roomSlides.addEventListener('touchstart', event => { touchStart = event.touches.length === 1 ? event.touches[0] : null; }, {passive: true});
+roomSlides.addEventListener('touchcancel', () => { touchStart = null; });
+roomSlides.addEventListener('touchend', event => {
+  if (!touchStart) return;
+  const delta = event.changedTouches[0].clientX - touchStart.clientX;
+  const vertical = event.changedTouches[0].clientY - touchStart.clientY;
+  if (Math.abs(delta) > 45 && Math.abs(delta) > Math.abs(vertical)) showPhoto(delta < 0 ? 1 : -1);
+  touchStart = null;
+});

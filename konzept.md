@@ -210,6 +210,17 @@ Jedes Werk hat eine eigene, teilbare Adresse, z. B. `livinggallery-morsbach.de/w
 - Statuswechsel „Verfügbar → Verkauft" in unter einer Minute, ohne Entwickler.
 - V1 versendet eine unverbindliche Anfrage an Micaella und bestätigt den Eingang. Vor dem Start klären, wie Angebot, Vertrag, Übergabe oder Versand anschließend erfolgen. Eine Shop-Anbindung ist eine spätere Entscheidung.
 
+### Projektnotiz: Fotorundgang im Grundriss (V1)
+
+**Entschieden und umgesetzt am 17.12.2026.** Quelle: VS-Code-Copilot-Chat im Projekt `livinggallery`, Sitzungs-ID `39279036-f15d-4711-bf20-8d4ca3d0f1dd`, Gespräch ab „was hälst du von eingeblendeten Pfeilen, die jeweils in den nächsten Raum zeigen …?“ und anschließende Korrekturen anhand der Fotos.
+
+| Entscheidung | Warum |
+| --- | --- |
+| Wohnzimmer, Küche und Flur lassen sich vom Grundriss aus als getrennte Fotogalerien öffnen. Die normalen Fotopfeile blättern im Raum; ein beschrifteter Pfeil an einer sichtbaren Tür wechselt direkt in den Zielraum. | Gäste können dem tatsächlichen Weg durch die Wohnung folgen, ohne zum Grundriss zurückzuspringen. Auch auf dem Handy ist vor dem Antippen klar, wohin ein Pfeil führt. |
+| Das Foto „Blick in die Küche“ gehört ins **Wohnzimmer**, nicht in den Flur. „Zur Küche“ öffnet die Ansicht „Die Küchenzeile“. | Korrektur im Chat: „das bild ist aber vom wohnzimmer zur küche“. Für die Zuordnung zählt, wo die Kamera stand, nicht welcher Raum durch die Tür zu sehen ist. |
+| Auf Küchenbild 2 „Im Durchgang“ führt der Pfeil an der **offenen Tür links** zur Wohnzimmeransicht „Vom Eingang“. Die **geschlossene Tür geradeaus** trägt nur das Schild „WC“. | Beide Ziele wurden im Chat ausdrücklich bestätigt. Am Entscheidungstag lagen keine WC-Fotos vor; ein klickbarer Pfeil würde eine Galerie versprechen, die es noch nicht gibt. |
+| In den Küchenansichten „Blick in den Flur“ und „Entlang der Zeile“ öffnet „Zum Flur“ die beiden Flurfotos. Dort ist kein Rückweg zur Küche markiert. | Die beiden Flurfotos zeigen Details, keine eindeutig erkennbare Küchentür. Einen Rückpfeil erst ergänzen, wenn ein passendes Foto den Durchgang zeigt. |
+
 ### 6.4 Ausbaustufe: 360°-Panorama-Tour „Betritt die Galerie" (Phase 2, sobald Fotos/Videos vorliegen)
 
 Das Flagschiff des digitalen Rundgangs: ein **voll begehbares 360°-Panorama der Wohnung**, in dem die Kunstwerke an den Wänden als klickbare Hotspots eingebettet sind – die Online-Version des realen Rundgangs.

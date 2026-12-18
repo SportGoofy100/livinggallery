@@ -1,0 +1,15 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Living Gallery: Webvorschau",
+			"type": "shell",
+			"command": "node",
+			"args": [
+				"server.cjs"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		}
+	]
+}

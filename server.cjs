@@ -3,7 +3,8 @@ const fs = require('node:fs');
 const path = require('node:path');
 const works = require('./data/works.json');
 const types = {'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.jpg':'image/jpeg','.svg':'image/svg+xml','.json':'application/json'};
-const allowed = new Set(['/index.html','/styles.css','/script.js','/data/works.json','/Grundriss.jpg','/assets/grundriss-clean.svg', ...works.map(w => w.image)]);
+const roomPhotos = ['wohnzimmer','wohnzimmer-detail','wohnzimmer-sofaecke','wohnzimmer-essplatz','wohnzimmer-kommode','wohnzimmer-gegenblick', ...Array.from({length: 7}, (_, index) => `kueche-${index + 1}`)];
+const allowed = new Set(['/index.html','/styles.css','/script.js','/data/works.json','/assets/grundriss-clean.svg','/assets/flur-1.jpg','/assets/flur-2.jpg', ...roomPhotos.map(name => `/assets/${name}.jpg`), ...works.map(w => w.image)]);
 const port = Number(process.env.PORT || 4173);
 const host = process.env.GALLERY_HOST || '127.0.0.1';
 http.createServer((req,res) => {
