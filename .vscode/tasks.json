@@ -8,6 +8,15 @@
 			"args": [
 				"server.cjs"
 			],
+			"windows": {
+				"type": "process",
+				"command": "powershell.exe",
+				"args": [
+					"-NoProfile",
+					"-Command",
+					"$env:GALLERY_HOST = Get-NetIPAddress -AddressFamily IPv4 -AddressState Preferred | Where-Object { $_.InterfaceAlias -match '^(WLAN|Wi-Fi)' -and $_.IPAddress -notlike '169.254.*' } | Select-Object -First 1 -ExpandProperty IPAddress; if (-not $env:GALLERY_HOST) { throw 'Keine WLAN-Adresse gefunden.' }; node server.cjs; exit $LASTEXITCODE"
+				]
+			},
 			"isBackground": true,
 			"problemMatcher": []
 		}
